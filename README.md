@@ -1,28 +1,28 @@
 # inventory
 
-갱신: 2026-11-28T10:46:49.547Z
+갱신: 2026-11-28T21:51:25.968Z
 대상: user:gyeomsonkim
 레포 17개 · 브랜치 32개 · 배포 환경 작성됨 0개
 
 | 레포 | 브랜치 | 기본 | 마지막 push | 배포 환경 |
 |---|---|---|---|---|
-| front_5th_chapter1-2 | gh-pages |  | 2025-04-03 |  |
-| front_5th_chapter1-2 | main | ✓ | 2025-04-03 |  |
 | front-5th-4-1_ktg | main | ✓ | 2025-05-29 |  |
-| front_5th_chapter1-3 | gh-pages |  | 2025-04-12 |  |
-| front_5th_chapter1-3 | main | ✓ | 2025-04-12 |  |
 | front_5th_chapter1-1 | gh-pages |  | 2025-03-28 |  |
 | front_5th_chapter1-1 | main | ✓ | 2025-03-28 |  |
+| front_5th_chapter1-3 | gh-pages |  | 2025-04-12 |  |
+| front_5th_chapter1-3 | main | ✓ | 2025-04-12 |  |
+| front_5th_chapter1-2 | gh-pages |  | 2025-04-03 |  |
+| front_5th_chapter1-2 | main | ✓ | 2025-04-03 |  |
 | front_5th_chapter2-1 | gh-pages |  | 2025-04-18 |  |
 | front_5th_chapter2-1 | main | ✓ | 2025-04-18 |  |
 | front_5th_chapter2-2 | main | ✓ | 2025-04-24 |  |
+| front_5th_chapter2-3 | main | ✓ | 2025-05-02 |  |
 | front_5th_chapter3-1 | easy |  | 2025-05-15 |  |
 | front_5th_chapter3-1 | hard |  | 2025-05-15 |  |
 | front_5th_chapter3-1 | main | ✓ | 2025-05-15 |  |
 | front_5th_chapter3-1 | medium |  | 2025-05-15 |  |
-| front_5th_chapter2-3 | main | ✓ | 2025-05-02 |  |
-| front_5th_chapter4-2_basic | main | ✓ | 2025-06-05 |  |
 | front_5th_chapter3-2 | main | ✓ | 2025-05-20 |  |
+| front_5th_chapter4-2_basic | main | ✓ | 2025-06-05 |  |
 | load_generate_AI | main | ✓ | 2025-11-18 |  |
 | Member_Community_Board | develop |  | 2024-02-05 |  |
 | Member_Community_Board | front-back-connect |  | 2024-02-05 |  |
@@ -36,7 +36,7 @@
 | MilkyWay_RN | develop |  | 2024-12-09 |  |
 | MilkyWay_RN | develop-layout |  | 2024-12-09 |  |
 | MilkyWay_RN | main | ✓ | 2024-12-09 |  |
-| my-index | main | ✓ | 2026-11-27 |  |
+| my-index | main | ✓ | 2026-11-28 |  |
 | onyx | main | ✓ | 2026-11-18 |  |
 
 ## 파일 구조
