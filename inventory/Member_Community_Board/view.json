@@ -3,7 +3,7 @@
   "repo": "Member_Community_Board",
   "branch": "view",
   "sha": "f85551f2acfd584781125d8dbbd296aba7d1c04f",
-  "collectedAt": "2026-12-07T11:59:17.529Z",
+  "collectedAt": "2026-12-08T03:44:07.548Z",
   "lockFiles": [
     "package-lock.json",
     "src/main/front/package-lock.json"
