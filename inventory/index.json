@@ -5,7 +5,7 @@
       "name": "gyeomsonkim"
     }
   ],
-  "generatedAt": "2026-12-09T15:22:01.244Z",
+  "generatedAt": "2026-12-10T17:11:22.742Z",
   "branches": [
     {
       "owner": "gyeomsonkim",
@@ -185,30 +185,6 @@
     },
     {
       "owner": "gyeomsonkim",
-      "repo": "milkyway-ExpressServer",
-      "branch": "develop",
-      "defaultBranch": false,
-      "pushedAt": "2024-06-18T07:46:26Z",
-      "file": "milkyway-ExpressServer/develop.json"
-    },
-    {
-      "owner": "gyeomsonkim",
-      "repo": "milkyway-ExpressServer",
-      "branch": "feautre/ktg/middleware",
-      "defaultBranch": false,
-      "pushedAt": "2024-06-18T07:46:26Z",
-      "file": "milkyway-ExpressServer/feautre__ktg__middleware.json"
-    },
-    {
-      "owner": "gyeomsonkim",
-      "repo": "milkyway-ExpressServer",
-      "branch": "main",
-      "defaultBranch": true,
-      "pushedAt": "2024-06-18T07:46:26Z",
-      "file": "milkyway-ExpressServer/main.json"
-    },
-    {
-      "owner": "gyeomsonkim",
       "repo": "MilkyWay_RN",
       "branch": "develop",
       "defaultBranch": false,
@@ -233,6 +209,30 @@
     },
     {
       "owner": "gyeomsonkim",
+      "repo": "milkyway-ExpressServer",
+      "branch": "develop",
+      "defaultBranch": false,
+      "pushedAt": "2024-06-18T07:46:26Z",
+      "file": "milkyway-ExpressServer/develop.json"
+    },
+    {
+      "owner": "gyeomsonkim",
+      "repo": "milkyway-ExpressServer",
+      "branch": "feautre/ktg/middleware",
+      "defaultBranch": false,
+      "pushedAt": "2024-06-18T07:46:26Z",
+      "file": "milkyway-ExpressServer/feautre__ktg__middleware.json"
+    },
+    {
+      "owner": "gyeomsonkim",
+      "repo": "milkyway-ExpressServer",
+      "branch": "main",
+      "defaultBranch": true,
+      "pushedAt": "2024-06-18T07:46:26Z",
+      "file": "milkyway-ExpressServer/main.json"
+    },
+    {
+      "owner": "gyeomsonkim",
       "repo": "Milky_Way_Front",
       "branch": "develop",
       "defaultBranch": false,
@@ -252,7 +252,7 @@
       "repo": "my-index",
       "branch": "main",
       "defaultBranch": true,
-      "pushedAt": "2026-12-09T00:55:35Z",
+      "pushedAt": "2026-12-09T15:22:02Z",
       "file": "my-index/main.json"
     },
     {
