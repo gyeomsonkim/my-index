@@ -1,6 +1,6 @@
 # inventory
 
-갱신: 2026-12-18T08:41:03.632Z
+갱신: 2026-12-18T19:11:46.265Z
 대상: user:gyeomsonkim
 레포 17개 · 브랜치 32개 · 배포 환경 작성됨 0개
 
@@ -9,10 +9,10 @@
 | front-5th-4-1_ktg | main | ✓ | 2025-05-29 |  |
 | front_5th_chapter1-1 | gh-pages |  | 2025-03-28 |  |
 | front_5th_chapter1-1 | main | ✓ | 2025-03-28 |  |
-| front_5th_chapter1-2 | gh-pages |  | 2025-04-03 |  |
-| front_5th_chapter1-2 | main | ✓ | 2025-04-03 |  |
 | front_5th_chapter1-3 | gh-pages |  | 2025-04-12 |  |
 | front_5th_chapter1-3 | main | ✓ | 2025-04-12 |  |
+| front_5th_chapter1-2 | gh-pages |  | 2025-04-03 |  |
+| front_5th_chapter1-2 | main | ✓ | 2025-04-03 |  |
 | front_5th_chapter2-1 | gh-pages |  | 2025-04-18 |  |
 | front_5th_chapter2-1 | main | ✓ | 2025-04-18 |  |
 | front_5th_chapter2-2 | main | ✓ | 2025-04-24 |  |
@@ -28,15 +28,15 @@
 | Member_Community_Board | front-back-connect |  | 2024-02-05 |  |
 | Member_Community_Board | main | ✓ | 2024-02-05 |  |
 | Member_Community_Board | view |  | 2024-02-05 |  |
+| Milky_Way_Front | develop |  | 2024-10-30 |  |
+| Milky_Way_Front | main | ✓ | 2024-10-30 |  |
 | milkyway-ExpressServer | develop |  | 2024-06-18 |  |
 | milkyway-ExpressServer | feautre/ktg/middleware |  | 2024-06-18 |  |
 | milkyway-ExpressServer | main | ✓ | 2024-06-18 |  |
 | MilkyWay_RN | develop |  | 2024-12-09 |  |
 | MilkyWay_RN | develop-layout |  | 2024-12-09 |  |
 | MilkyWay_RN | main | ✓ | 2024-12-09 |  |
-| my-index | main | ✓ | 2026-12-17 |  |
-| Milky_Way_Front | develop |  | 2024-10-30 |  |
-| Milky_Way_Front | main | ✓ | 2024-10-30 |  |
+| my-index | main | ✓ | 2026-12-18 |  |
 | onyx | main | ✓ | 2026-11-18 |  |
 
 ## 파일 구조
