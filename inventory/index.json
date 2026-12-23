@@ -5,7 +5,7 @@
       "name": "gyeomsonkim"
     }
   ],
-  "generatedAt": "2026-12-22T20:30:08.145Z",
+  "generatedAt": "2026-12-23T09:00:25.197Z",
   "branches": [
     {
       "owner": "gyeomsonkim",
@@ -81,6 +81,22 @@
     },
     {
       "owner": "gyeomsonkim",
+      "repo": "front_5th_chapter2-3",
+      "branch": "main",
+      "defaultBranch": true,
+      "pushedAt": "2025-05-02T00:55:56Z",
+      "file": "front_5th_chapter2-3/main.json"
+    },
+    {
+      "owner": "gyeomsonkim",
+      "repo": "front_5th_chapter2-2",
+      "branch": "main",
+      "defaultBranch": true,
+      "pushedAt": "2025-04-24T15:42:31Z",
+      "file": "front_5th_chapter2-2/main.json"
+    },
+    {
+      "owner": "gyeomsonkim",
       "repo": "front_5th_chapter3-1",
       "branch": "easy",
       "defaultBranch": false,
@@ -113,27 +129,11 @@
     },
     {
       "owner": "gyeomsonkim",
-      "repo": "front_5th_chapter2-2",
+      "repo": "load_generate_AI",
       "branch": "main",
       "defaultBranch": true,
-      "pushedAt": "2025-04-24T15:42:31Z",
-      "file": "front_5th_chapter2-2/main.json"
-    },
-    {
-      "owner": "gyeomsonkim",
-      "repo": "front_5th_chapter2-3",
-      "branch": "main",
-      "defaultBranch": true,
-      "pushedAt": "2025-05-02T00:55:56Z",
-      "file": "front_5th_chapter2-3/main.json"
-    },
-    {
-      "owner": "gyeomsonkim",
-      "repo": "front_5th_chapter3-2",
-      "branch": "main",
-      "defaultBranch": true,
-      "pushedAt": "2025-05-20T11:02:24Z",
-      "file": "front_5th_chapter3-2/main.json"
+      "pushedAt": "2025-11-18T12:14:47Z",
+      "file": "load_generate_AI/main.json"
     },
     {
       "owner": "gyeomsonkim",
@@ -145,11 +145,11 @@
     },
     {
       "owner": "gyeomsonkim",
-      "repo": "load_generate_AI",
+      "repo": "front_5th_chapter3-2",
       "branch": "main",
       "defaultBranch": true,
-      "pushedAt": "2025-11-18T12:14:47Z",
-      "file": "load_generate_AI/main.json"
+      "pushedAt": "2025-05-20T11:02:24Z",
+      "file": "front_5th_chapter3-2/main.json"
     },
     {
       "owner": "gyeomsonkim",
@@ -252,7 +252,7 @@
       "repo": "my-index",
       "branch": "main",
       "defaultBranch": true,
-      "pushedAt": "2026-12-22T09:26:36Z",
+      "pushedAt": "2026-12-22T20:30:10Z",
       "file": "my-index/main.json"
     },
     {
