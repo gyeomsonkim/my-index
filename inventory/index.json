@@ -5,8 +5,16 @@
       "name": "gyeomsonkim"
     }
   ],
-  "generatedAt": "2026-12-26T19:01:57.894Z",
+  "generatedAt": "2026-12-27T09:18:36.372Z",
   "branches": [
+    {
+      "owner": "gyeomsonkim",
+      "repo": "front-5th-4-1_ktg",
+      "branch": "main",
+      "defaultBranch": true,
+      "pushedAt": "2025-05-29T14:19:37Z",
+      "file": "front-5th-4-1_ktg/main.json"
+    },
     {
       "owner": "gyeomsonkim",
       "repo": "front_5th_chapter1-1",
@@ -38,14 +46,6 @@
       "defaultBranch": true,
       "pushedAt": "2025-04-03T16:30:57Z",
       "file": "front_5th_chapter1-2/main.json"
-    },
-    {
-      "owner": "gyeomsonkim",
-      "repo": "front-5th-4-1_ktg",
-      "branch": "main",
-      "defaultBranch": true,
-      "pushedAt": "2025-05-29T14:19:37Z",
-      "file": "front-5th-4-1_ktg/main.json"
     },
     {
       "owner": "gyeomsonkim",
@@ -105,14 +105,6 @@
     },
     {
       "owner": "gyeomsonkim",
-      "repo": "front_5th_chapter2-3",
-      "branch": "main",
-      "defaultBranch": true,
-      "pushedAt": "2025-05-02T00:55:56Z",
-      "file": "front_5th_chapter2-3/main.json"
-    },
-    {
-      "owner": "gyeomsonkim",
       "repo": "front_5th_chapter2-1",
       "branch": "gh-pages",
       "defaultBranch": false,
@@ -129,6 +121,14 @@
     },
     {
       "owner": "gyeomsonkim",
+      "repo": "front_5th_chapter2-3",
+      "branch": "main",
+      "defaultBranch": true,
+      "pushedAt": "2025-05-02T00:55:56Z",
+      "file": "front_5th_chapter2-3/main.json"
+    },
+    {
+      "owner": "gyeomsonkim",
       "repo": "front_5th_chapter3-2",
       "branch": "main",
       "defaultBranch": true,
@@ -137,19 +137,19 @@
     },
     {
       "owner": "gyeomsonkim",
-      "repo": "front_5th_chapter4-2_basic",
-      "branch": "main",
-      "defaultBranch": true,
-      "pushedAt": "2025-06-05T14:40:13Z",
-      "file": "front_5th_chapter4-2_basic/main.json"
-    },
-    {
-      "owner": "gyeomsonkim",
       "repo": "load_generate_AI",
       "branch": "main",
       "defaultBranch": true,
       "pushedAt": "2025-11-18T12:14:47Z",
       "file": "load_generate_AI/main.json"
+    },
+    {
+      "owner": "gyeomsonkim",
+      "repo": "front_5th_chapter4-2_basic",
+      "branch": "main",
+      "defaultBranch": true,
+      "pushedAt": "2025-06-05T14:40:13Z",
+      "file": "front_5th_chapter4-2_basic/main.json"
     },
     {
       "owner": "gyeomsonkim",
@@ -225,14 +225,6 @@
     },
     {
       "owner": "gyeomsonkim",
-      "repo": "my-index",
-      "branch": "main",
-      "defaultBranch": true,
-      "pushedAt": "2026-12-26T08:57:30Z",
-      "file": "my-index/main.json"
-    },
-    {
-      "owner": "gyeomsonkim",
       "repo": "MilkyWay_RN",
       "branch": "develop",
       "defaultBranch": false,
@@ -254,6 +246,14 @@
       "defaultBranch": true,
       "pushedAt": "2024-12-09T14:47:05Z",
       "file": "MilkyWay_RN/main.json"
+    },
+    {
+      "owner": "gyeomsonkim",
+      "repo": "my-index",
+      "branch": "main",
+      "defaultBranch": true,
+      "pushedAt": "2026-12-26T19:01:59Z",
+      "file": "my-index/main.json"
     },
     {
       "owner": "gyeomsonkim",
