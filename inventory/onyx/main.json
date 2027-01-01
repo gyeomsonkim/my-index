@@ -3,7 +3,7 @@
   "repo": "onyx",
   "branch": "main",
   "sha": "b21a01885f827d3c6507a8dcd412b9f123f6d16b",
-  "collectedAt": "2027-01-01T10:06:06.697Z",
+  "collectedAt": "2027-01-01T21:26:15.875Z",
   "lockFiles": [
     "deployment/craft-runtime/requirements.txt"
   ],
